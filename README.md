@@ -2,6 +2,12 @@
 
 An end-to-end Machine Learning project that predicts whether a telecom customer is likely to leave the company.
 
+## Live Project Links
+
+- **Live Dashboard:** [Open Customer Churn Dashboard](https://customer-churn-prediction-k7pog9l6c3ttmurkcdqmre.streamlit.app/)
+- **GitHub Repository:** [View Source Code](https://github.com/nikitajadhav-01/Customer-Churn-Prediction)
+- **Live API Documentation:** [Explore FastAPI](https://customer-churn-api-8ywi.onrender.com/docs)
+
 ## Project Overview
 
 Customer churn is a major challenge for telecom companies. This project uses machine learning to identify customers who may leave, helping businesses take proactive retention measures.
@@ -112,10 +118,9 @@ The application returns:
 
 ## Future Improvements
 
-- Deploy the Streamlit dashboard online
-- Deploy the FastAPI backend
 - Add model monitoring
 - Improve prediction performance
+- Add more customer analytics
 
 ## Author
 
