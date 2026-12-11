@@ -1,7 +1,12 @@
 pandas
 numpy
+scikit-learn==1.7.2
+streamlit
+requests
+fastapi
+uvicorn
+joblib
 matplotlib
 seaborn
-scikit-learn
-joblib
-jupyter
+plotly
+xgboost
